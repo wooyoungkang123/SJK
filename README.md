@@ -68,15 +68,6 @@ SJK/
 └── *.html            # Other pages
 ```
 
-## Screenshots
-
-The website features:
-- Modern hero slider with promotional images
-- Clean navigation with multiple brand categories
-- Responsive mobile menu
-- Professional company information sections
-- Step-by-step ordering process visualization
-
 ## Note
 
 This is a **frontend-only** project. Backend functionality (authentication, database, payment processing) would need to be implemented separately for a production environment.
@@ -85,8 +76,4 @@ This is a **frontend-only** project. Backend functionality (authentication, data
 
 This project is for portfolio demonstration purposes.
 
----
-
-**Developer:** Woo Young Kang  
-**Year:** 2025
 
